@@ -71,7 +71,7 @@ describe('Módulos IV y V: Historial y Documentos', () => {
     test('TC-HIS-008: Intento de descarga con sesión expirada', () => {
         const resultado = generarConstancia({ deuda: 0, sesionActiva: false, tieneMatricula: true });
         expect(resultado.exito).toBe(false);
-        expect(resultado.mensaje).toBe('Sesión expirada por inactividad'); // [cite: 821]
+        expect(resultado.mensaje).toBe('Sesión expirada por inactividad');
     });
 
     test('TC-DOC-010: Intento de descarga en periodo sin matrícula', () => {
